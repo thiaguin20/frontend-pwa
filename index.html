@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Controle de Estoque</title>
+<link rel="manifest" href="/manifest.json" />
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<header>
+  <h1>Controle de Estoque</h1>
+  <div id="alerta" class="alert hidden"></div>
+</header>
+
+<main>
+  <section class="controls">
+    <div class="add">
+      <input id="novoNome" placeholder="Nome do item" />
+      <input id="novoQtd" type="number" min="0" placeholder="Quantidade" />
+      <input id="novoMin" type="number" min="0" placeholder="Mínimo" />
+      <input id="novoUn" placeholder="Unidade (ex: un, kg)" style="width:90px" />
+      <button id="btnAdd">Adicionar</button>
+    </div>
+
+    <div class="bulk">
+      <button id="btnEntrada" class="entrada">Registrar Entrada (selecionados)</button>
+      <button id="btnSaida" class="saida">Registrar Saída (selecionados)</button>
+    </div>
+  </section>
+
+  <section id="lista" class="lista"></section>
+</main>
+
+<footer>
+  <small>Instale: menu do navegador → "Adicionar à tela inicial"</small>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
